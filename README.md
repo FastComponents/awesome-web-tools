@@ -8,6 +8,7 @@
 
 ## Images
 
+- [LobbyClip photo layout](https://www.lobbyclip.com/) - Free two-photo layout preview and PNG download without signup; separate AI video generation is paid.
 - [Squoosh](https://squoosh.app)
 
 ## Performance Monitoring
